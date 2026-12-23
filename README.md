@@ -8,6 +8,8 @@ the chip: CMSIS, the ST HAL, memory layout and limits.
 
 ## Build and flash
 
+Compiled images are in [Releases](https://github.com/aris-radio/firmware-stm32f4xx/releases). To build it:
+
 ```bash
 ./BUILD.sh            # arm-none-eabi-gcc of this machine; "./BUILD.sh docker" needs only Docker
 ./FLASH.sh swd        # ST-Link. Also: uart, usb, cube
@@ -34,7 +36,7 @@ arisr send "hello"
 |---|---|
 | Longest message | 2048 bytes |
 | Nodes remembered | 64 |
-| Flash / RAM used | 30 KB / 47 KB of 512 / 128 KB |
+| Flash / RAM used | 32 KB / 49 KB of 512 / 128 KB |
 | Configuration store | sectors 6 and 7 (last 256 KB) |
 
 ## Status
