@@ -36,7 +36,7 @@ arisr send "hello"
 |---|---|
 | Longest message | 2048 bytes |
 | Nodes remembered | 64 |
-| Flash / RAM used | 32 KB / 49 KB of 512 / 128 KB |
+| Flash / RAM used | 34 KB / 49 KB of 512 / 128 KB |
 | Configuration store | sectors 6 and 7 (last 256 KB) |
 
 ## Status
