@@ -15,6 +15,7 @@ Compiled images are in [Releases](https://github.com/aris-radio/firmware-stm32f4
 ```bash
 ./BUILD.sh            # arm-none-eabi-gcc of this machine; "./BUILD.sh docker" needs only Docker
 ./FLASH.sh swd        # ST-Link. Also: uart, usb, cube
+make clean all HSE=25 # for a board with a crystal of 25 MHz, such as many Black Pill
 ```
 
 `lib/configure.sh` downloads the two libraries unless they are cloned next to this repository.

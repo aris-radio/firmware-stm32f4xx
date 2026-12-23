@@ -6,7 +6,9 @@
 #define HAL_RCC_MODULE_ENABLED
 #define HAL_GPIO_MODULE_ENABLED
 #define HAL_FLASH_MODULE_ENABLED
+#ifndef HSE_VALUE                       /* make HSE=25 for a board with that crystal */
 #define HSE_VALUE 8000000U
+#endif
 #define HSE_STARTUP_TIMEOUT 100U
 #define HSI_VALUE 16000000U
 #define LSI_VALUE 32000U
