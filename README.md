@@ -45,7 +45,7 @@ arisr send "hello"
 ## Status
 
 Compiles without warnings with GCC 9. The image has been run in Renode: two boards provision, find each other and exchange
-acknowledged, fragmented messages through a model of the SX1276. **It has not been run on a physical board yet**, and the
+acknowledged, fragmented messages through models of the SX1276 and the SX1262. **It has not been run on a physical board yet**, and the
 SPI slave port could not be emulated.
 
 Check the radio rules of your country before connecting an antenna.

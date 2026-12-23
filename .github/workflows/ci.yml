@@ -20,6 +20,7 @@ jobs:
           echo "00e113cdbd0f5354cf2f64bbe3f5a070d8958409542fca66e45ac97d982938c0  renode-1.16.1.linux-portable-dotnet.tar.gz" | sha256sum -c
           tar xzf renode-1.16.1.linux-portable-dotnet.tar.gz
           RENODE=$(echo $PWD/renode_1.16.1*/renode) firmware-core/emulation/run.sh f411 firmware-stm32f4xx/bin/*.elf
+          RENODE=$(echo $PWD/renode_1.16.1*/renode) firmware-core/emulation/run.sh f411 firmware-stm32f4xx/bin/*.elf sx1262
       - name: The same for boards with a crystal of 25 MHz
         run: cd firmware-stm32f4xx && mkdir out && cp bin/*.* out && make clean && make -j4 HSE=25 && cp bin/*.* out
       - uses: actions/upload-artifact@v4
